@@ -1,0 +1,9 @@
+﻿.idea/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+Week2_Data_Science_Project/
+
+Week2_Data_Science_Project/
